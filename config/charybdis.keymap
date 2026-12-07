@@ -79,8 +79,8 @@
             bindings = <
 &kp F1     &kp F2        &kp F3        &kp F4        &kp F5        &kp F6        &kp F7    &kp F8     &kp F9    &kp F10   &kp F11    &kp DEL
 &kp GRAVE  &mkp MB5      &kp HOME      &kp UP        &kp END       &kp PG_UP     &kp F12   &kp MINUS  &kp EQUAL &kp LBKT  &kp PSCRN  &kp INS
-&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &kp UNDER  &kp PLUS  &kp RBKT  &none      &bt BT_CLR
-&trans     &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &none     &to 2      &none     &none     &none      &trans
+&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &kp UNDER  &kp PLUS  &kp RBKT  &none      &none
+&trans     &none         &none         &none         &none         &none         &none     &to 3      &none     &none     &to 2      &trans
                                        &trans        &trans        &trans        &trans    &trans
                                                      &mkp MB1      &mkp MB2      &trans
             >;
@@ -88,25 +88,37 @@
             sensor-bindings = <&scroll_vertical_encoder>, <&scroll_horizontal_encoder>;
         };
 
+        // Windows Bluetooth コントロール用レイヤー
         layer_2 {
+            bindings = <
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &none  &none  &none  &none  &none  &bt BT_CLR_ALL
+&none       &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &none
+&none       &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &none
+&none       &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &to 0
+                                        &none         &none         &none         &none  &none
+                                                      &none         &none         &none
+            >;
+        };
+
+        layer_3 {
             bindings = <
 &kp ESC     &kp N1  &kp N2  &kp N3  &kp N4           &kp N5        &kp N6     &kp N7           &kp N8     &kp N9   &kp N0    &kp BACKSPACE
 &kp TAB     &kp Q   &kp W   &kp E   &kp R            &kp T         &kp Y      &kp U            &kp I      &kp O    &kp P     &kp BSLH
 &kp LGUI    &kp A   &kp S   &kp D   &kp F            &kp G         &kp H      &kp J            &kp K      &kp L    &kp SEMI  &kp SQT
 &kp LSHIFT  &kp Z   &kp X   &kp C   &kp V            &kp B         &kp N      &kp M            &kp COMMA  &kp DOT  &kp FSLH  &kp RSHIFT
-                            &mo 3   &kp SPACE        &mt LALT LANG2  &mt RALT LANG1  &kp ENTER
+                            &mo 4   &kp SPACE        &mt LALT LANG2  &mt RALT LANG1  &kp ENTER
                                     &mkp MB1         &mkp MB2      &kp LCTRL
             >;
 
             sensor-bindings = <&scroll_vertical_encoder &scroll_vertical_encoder>;
         };
 
-        layer_3 {
+        layer_4 {
             bindings = <
 &kp F1     &kp F2        &kp F3        &kp F4        &kp F5        &kp F6        &kp F7    &kp F8     &kp F9    &kp F10   &kp F11    &kp DEL
 &kp GRAVE  &mkp MB5      &kp HOME      &kp UP        &kp END       &kp PG_UP     &kp F12   &kp MINUS  &kp EQUAL &kp LBKT  &kp PSCRN  &kp INS
-&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &kp UNDER  &kp PLUS  &kp RBKT  &none      &bt BT_CLR
-&trans     &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &to 0     &none      &none     &none     &none      &trans
+&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &kp UNDER  &kp PLUS  &kp RBKT  &none      &none
+&trans     &none         &none         &none         &none         &none         &to 0     &none      &none     &none     &to 5      &trans
                                        &trans        &trans        &trans        &trans    &trans
                                                      &mkp MB1      &mkp MB2      &trans
             >;
@@ -114,25 +126,15 @@
             sensor-bindings = <&scroll_vertical_encoder>, <&scroll_horizontal_encoder>;
         };
 
-        layer_4 {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans
-                                &trans  &trans    &trans
-            >;
-        };
-
+        // macOS Bluetooth コントロール用レイヤー
         layer_5 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans
-                                &trans  &trans    &trans
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &none  &none  &none  &none  &none  &bt BT_CLR_ALL
+&none       &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &none
+&none       &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &none
+&none       &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &to 3
+                                        &none         &none         &none         &none  &none
+                                                      &none         &none         &none
             >;
         };
 
