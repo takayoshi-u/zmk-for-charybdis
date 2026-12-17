@@ -4,7 +4,7 @@ Charybdis (4x6) 分割キーボード（トラックボール付き）用の ZMK
 
 ## キーマップ
 
-![Keymap Layout](docs/keymap_layout.png)
+![Keymap Layout](docs/keymap_layout.svg)
 
 ## 主な設定ファイル
 
