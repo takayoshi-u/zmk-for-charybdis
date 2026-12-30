@@ -203,14 +203,18 @@
     <text x="469" y="865" class="key-main" fill="#0369A1">END</text>
     <rect x="519" y="828" width="88" height="74" rx="10" ry="10" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.8"/>
     <text x="563" y="865" class="key-main" fill="#0369A1">PgUp</text>
-    <rect x="711" y="828" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
+    <rect x="711" y="828" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
+    <text x="755" y="854" class="key-main" fill="#A16207">-</text>
+    <text x="755" y="881" class="key-sub" fill="#CA8A04">_</text>
     <rect x="805" y="828" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="849" y="865" class="key-main" fill="#A16207">-</text>
+    <text x="849" y="854" class="key-main" fill="#A16207">=</text>
+    <text x="849" y="881" class="key-sub" fill="#CA8A04">+</text>
     <rect x="899" y="828" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="943" y="865" class="key-main" fill="#A16207">=</text>
+    <text x="943" y="854" class="key-main" fill="#A16207">[</text>
+    <text x="943" y="881" class="key-sub" fill="#CA8A04">{</text>
     <rect x="993" y="828" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="1037" y="854" class="key-main" fill="#A16207">[</text>
-    <text x="1037" y="881" class="key-sub" fill="#CA8A04">{</text>
+    <text x="1037" y="854" class="key-main" fill="#A16207">]</text>
+    <text x="1037" y="881" class="key-sub" fill="#CA8A04">}</text>
     <rect x="1087" y="865" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
     <text x="1131" y="902" class="key-main" fill="#334155">PrtSc</text>
     <rect x="1181" y="865" width="88" height="74" rx="10" ry="10" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.8"/>
@@ -233,13 +237,9 @@
     <text x="563" y="947" class="key-main" fill="#0369A1">PgDn</text>
     <rect x="711" y="910" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
     <text x="755" y="947" class="key-main" fill="#334155">CAPS</text>
-    <rect x="805" y="910" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="849" y="947" class="key-main" fill="#A16207">_</text>
-    <rect x="899" y="910" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="943" y="947" class="key-main" fill="#A16207">+</text>
-    <rect x="993" y="910" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="1037" y="936" class="key-main" fill="#A16207">]</text>
-    <text x="1037" y="963" class="key-sub" fill="#CA8A04">}</text>
+    <rect x="805" y="910" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
+    <rect x="899" y="910" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
+    <rect x="993" y="910" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
     <rect x="1087" y="947" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
     <text x="1131" y="984" class="key-main" fill="#334155">F11</text>
     <rect x="1181" y="947" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
@@ -256,15 +256,14 @@
     <text x="849" y="1018" class="key-main" fill="#C2410C">Mac</text>
     <text x="849" y="1045" class="key-sub" fill="#EA580C">TO 3</text>
     <rect x="899" y="992" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
-    <rect x="993" y="992" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
-    <rect x="1087" y="1029" width="88" height="74" rx="10" ry="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
-    <text x="1131" y="1055" class="key-main" fill="#6D28D9">BT</text>
-    <text x="1131" y="1082" class="key-sub" fill="#7C3AED">TO 2</text>
+    <rect x="993" y="992" width="88" height="74" rx="10" ry="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
+    <text x="1037" y="1018" class="key-main" fill="#6D28D9">BT</text>
+    <text x="1037" y="1045" class="key-sub" fill="#7C3AED">TO 2</text>
+    <rect x="1087" y="1029" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
     <rect x="1181" y="1029" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="1225" y="1066" class="key-main" fill="#94A3B8">▽</text>
-    <rect x="331" y="1086" width="88" height="74" rx="10" ry="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
-    <text x="375" y="1112" class="key-main" fill="#C2410C">MO 1</text>
-    <text x="375" y="1139" class="key-sub" fill="#EA580C">Active</text>
+    <rect x="331" y="1086" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+    <text x="375" y="1123" class="key-main" fill="#94A3B8">▽</text>
     <rect x="425" y="1086" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="469" y="1123" class="key-main" fill="#94A3B8">▽</text>
     <rect x="519" y="1086" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
@@ -273,12 +272,10 @@
     <text x="755" y="1123" class="key-main" fill="#94A3B8">▽</text>
     <rect x="805" y="1086" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="849" y="1123" class="key-main" fill="#94A3B8">▽</text>
-    <rect x="425" y="1168" width="88" height="74" rx="10" ry="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.8"/>
-    <text x="469" y="1194" class="key-main" fill="#047857">MB1</text>
-    <text x="469" y="1221" class="key-sub" fill="#10B981">左クリック</text>
-    <rect x="519" y="1168" width="88" height="74" rx="10" ry="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.8"/>
-    <text x="563" y="1194" class="key-main" fill="#047857">MB2</text>
-    <text x="563" y="1221" class="key-sub" fill="#10B981">右クリック</text>
+    <rect x="425" y="1168" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+    <text x="469" y="1205" class="key-main" fill="#94A3B8">▽</text>
+    <rect x="519" y="1168" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+    <text x="563" y="1205" class="key-main" fill="#94A3B8">▽</text>
     <rect x="711" y="1168" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="755" y="1205" class="key-main" fill="#94A3B8">▽</text>
     <circle cx="975" cy="1170" r="58" fill="#FFF7ED" stroke="#FDBA74" stroke-width="3"/>
@@ -557,14 +554,18 @@
     <text x="469" y="2653" class="key-main" fill="#0369A1">END</text>
     <rect x="519" y="2616" width="88" height="74" rx="10" ry="10" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.8"/>
     <text x="563" y="2653" class="key-main" fill="#0369A1">PgUp</text>
-    <rect x="711" y="2616" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
+    <rect x="711" y="2616" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
+    <text x="755" y="2642" class="key-main" fill="#A16207">-</text>
+    <text x="755" y="2669" class="key-sub" fill="#CA8A04">_</text>
     <rect x="805" y="2616" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="849" y="2653" class="key-main" fill="#A16207">-</text>
+    <text x="849" y="2642" class="key-main" fill="#A16207">=</text>
+    <text x="849" y="2669" class="key-sub" fill="#CA8A04">+</text>
     <rect x="899" y="2616" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="943" y="2653" class="key-main" fill="#A16207">=</text>
+    <text x="943" y="2642" class="key-main" fill="#A16207">[</text>
+    <text x="943" y="2669" class="key-sub" fill="#CA8A04">{</text>
     <rect x="993" y="2616" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="1037" y="2642" class="key-main" fill="#A16207">[</text>
-    <text x="1037" y="2669" class="key-sub" fill="#CA8A04">{</text>
+    <text x="1037" y="2642" class="key-main" fill="#A16207">]</text>
+    <text x="1037" y="2669" class="key-sub" fill="#CA8A04">}</text>
     <rect x="1087" y="2653" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
     <text x="1131" y="2690" class="key-main" fill="#334155">PrtSc</text>
     <rect x="1181" y="2653" width="88" height="74" rx="10" ry="10" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.8"/>
@@ -587,13 +588,9 @@
     <text x="563" y="2735" class="key-main" fill="#0369A1">PgDn</text>
     <rect x="711" y="2698" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
     <text x="755" y="2735" class="key-main" fill="#334155">CAPS</text>
-    <rect x="805" y="2698" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="849" y="2735" class="key-main" fill="#A16207">_</text>
-    <rect x="899" y="2698" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="943" y="2735" class="key-main" fill="#A16207">+</text>
-    <rect x="993" y="2698" width="88" height="74" rx="10" ry="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.8"/>
-    <text x="1037" y="2724" class="key-main" fill="#A16207">]</text>
-    <text x="1037" y="2751" class="key-sub" fill="#CA8A04">}</text>
+    <rect x="805" y="2698" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
+    <rect x="899" y="2698" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
+    <rect x="993" y="2698" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
     <rect x="1087" y="2735" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
     <text x="1131" y="2772" class="key-main" fill="#334155">F11</text>
     <rect x="1181" y="2735" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
@@ -610,15 +607,14 @@
     <text x="755" y="2833" class="key-sub" fill="#EA580C">TO 0</text>
     <rect x="805" y="2780" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
     <rect x="899" y="2780" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
-    <rect x="993" y="2780" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
-    <rect x="1087" y="2817" width="88" height="74" rx="10" ry="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
-    <text x="1131" y="2843" class="key-main" fill="#6D28D9">BT</text>
-    <text x="1131" y="2870" class="key-sub" fill="#7C3AED">TO 5</text>
+    <rect x="993" y="2780" width="88" height="74" rx="10" ry="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
+    <text x="1037" y="2806" class="key-main" fill="#6D28D9">BT</text>
+    <text x="1037" y="2833" class="key-sub" fill="#7C3AED">TO 5</text>
+    <rect x="1087" y="2817" width="88" height="74" rx="10" ry="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.8"/>
     <rect x="1181" y="2817" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="1225" y="2854" class="key-main" fill="#94A3B8">▽</text>
-    <rect x="331" y="2874" width="88" height="74" rx="10" ry="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
-    <text x="375" y="2900" class="key-main" fill="#C2410C">MO 4</text>
-    <text x="375" y="2927" class="key-sub" fill="#EA580C">Active</text>
+    <rect x="331" y="2874" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+    <text x="375" y="2911" class="key-main" fill="#94A3B8">▽</text>
     <rect x="425" y="2874" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="469" y="2911" class="key-main" fill="#94A3B8">▽</text>
     <rect x="519" y="2874" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
@@ -627,12 +623,10 @@
     <text x="755" y="2911" class="key-main" fill="#94A3B8">▽</text>
     <rect x="805" y="2874" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="849" y="2911" class="key-main" fill="#94A3B8">▽</text>
-    <rect x="425" y="2956" width="88" height="74" rx="10" ry="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.8"/>
-    <text x="469" y="2982" class="key-main" fill="#047857">MB1</text>
-    <text x="469" y="3009" class="key-sub" fill="#10B981">左クリック</text>
-    <rect x="519" y="2956" width="88" height="74" rx="10" ry="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.8"/>
-    <text x="563" y="2982" class="key-main" fill="#047857">MB2</text>
-    <text x="563" y="3009" class="key-sub" fill="#10B981">右クリック</text>
+    <rect x="425" y="2956" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+    <text x="469" y="2993" class="key-main" fill="#94A3B8">▽</text>
+    <rect x="519" y="2956" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+    <text x="563" y="2993" class="key-main" fill="#94A3B8">▽</text>
     <rect x="711" y="2956" width="88" height="74" rx="10" ry="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
     <text x="755" y="2993" class="key-main" fill="#94A3B8">▽</text>
     <circle cx="975" cy="2958" r="58" fill="#FFF7ED" stroke="#FDBA74" stroke-width="3"/>

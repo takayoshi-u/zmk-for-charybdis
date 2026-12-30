@@ -78,11 +78,11 @@
         layer_1 {
             bindings = <
 &kp GRAVE  &kp F1        &kp F2        &kp F3        &kp F4        &kp F5        &kp F6    &kp F7     &kp F8    &kp F9    &kp F10    &kp DEL
-&trans     &mkp MB5      &kp HOME      &kp UP        &kp END       &kp PG_UP     &none     &kp MINUS  &kp EQUAL &kp LBKT  &kp PSCRN  &kp INS
-&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &kp UNDER  &kp PLUS  &kp RBKT  &kp F11    &kp F12
-&trans     &none         &none         &none         &none         &none         &none     &to 3      &none     &none     &to 2      &trans
+&trans     &mkp MB5      &kp HOME      &kp UP        &kp END       &kp PG_UP     &kp MINUS &kp EQUAL  &kp LBKT  &kp RBKT  &kp PSCRN  &kp INS
+&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &none      &none     &none     &kp F11    &kp F12
+&trans     &none         &none         &none         &none         &none         &none     &to 3      &none     &to 2     &none      &trans
                                        &trans        &trans        &trans        &trans    &trans
-                                                     &mkp MB1      &mkp MB2      &trans
+                                                     &trans        &trans        &trans
             >;
 
             sensor-bindings = <&scroll_vertical_encoder>, <&scroll_horizontal_encoder>;
@@ -116,11 +116,11 @@
         layer_4 {
             bindings = <
 &kp GRAVE  &kp F1        &kp F2        &kp F3        &kp F4        &kp F5        &kp F6    &kp F7     &kp F8    &kp F9    &kp F10    &kp DEL
-&trans     &mkp MB5      &kp HOME      &kp UP        &kp END       &kp PG_UP     &none     &kp MINUS  &kp EQUAL &kp LBKT  &kp PSCRN  &kp INS
-&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &kp UNDER  &kp PLUS  &kp RBKT  &kp F11    &kp F12
-&trans     &none         &none         &none         &none         &none         &to 0     &none      &none     &none     &to 5      &trans
+&trans     &mkp MB5      &kp HOME      &kp UP        &kp END       &kp PG_UP     &kp MINUS &kp EQUAL  &kp LBKT  &kp RBKT  &kp PSCRN  &kp INS
+&trans     &mkp MB4      &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN     &kp CAPS  &none      &none     &none     &kp F11    &kp F12
+&trans     &none         &none         &none         &none         &none         &to 0     &none      &none     &to 5     &none      &trans
                                        &trans        &trans        &trans        &trans    &trans
-                                                     &mkp MB1      &mkp MB2      &trans
+                                                     &trans        &trans        &trans
             >;
 
             sensor-bindings = <&scroll_vertical_encoder>, <&scroll_horizontal_encoder>;
